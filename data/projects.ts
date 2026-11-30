@@ -47,7 +47,7 @@ export const projects: Project[] = [
       src: "/images/projects/wallet-ai.webp",
       alt: "Panel de Wallet AI con balance total, gastos por categoría y el chat del agente de soporte",
       width: 1600,
-      height: 814,
+      height: 833,
     },
     technologies: ["Next.js", "TypeScript", "FastAPI", "PostgreSQL", "LangChain", "LangGraph", "ChromaDB", "Gemini"],
     links: [{ type: "demo", href: "https://wallet-ai-alpha.vercel.app/" }],
