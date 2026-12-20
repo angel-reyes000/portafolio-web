@@ -1,6 +1,7 @@
 import Image from "next/image";
+import Link from "next/link";
 import type { IconType } from "react-icons";
-import { FiExternalLink, FiFigma, FiGithub, FiTool } from "react-icons/fi";
+import { FiArrowRight, FiExternalLink, FiFigma, FiGithub, FiTag, FiTool } from "react-icons/fi";
 import { projectCategories } from "@/data/projects";
 import type { Project, ProjectLinkType } from "@/types/content";
 import { Card } from "@/components/ui/Card";
@@ -53,6 +54,23 @@ export function ProjectCard({ project, variant = "full", preload = false }: Proj
           <div className="mt-5 flex items-center gap-2 border-t border-border pt-4 text-sm font-medium text-muted">
             <FiTool className="size-4 text-accent" aria-hidden="true" />
             En desarrollo
+          </div>
+        )}
+
+        {project.forSale && (
+          <div className="mt-5 flex flex-wrap items-center justify-between gap-x-5 gap-y-2 border-t border-border pt-4 text-sm font-medium">
+            <span className="inline-flex items-center gap-2 text-fg">
+              <FiTag className="size-4 text-accent" aria-hidden="true" />
+              En venta
+            </span>
+            <Link
+              href="/contacto"
+              className="inline-flex min-h-6 items-center gap-1.5 text-accent transition-colors duration-200 hover:text-accent-hover"
+            >
+              Me interesa
+              <span className="sr-only"> comprar {project.title}</span>
+              <FiArrowRight className="size-4" aria-hidden="true" />
+            </Link>
           </div>
         )}
 

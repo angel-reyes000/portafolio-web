@@ -88,6 +88,8 @@ export interface Project {
   legacy?: boolean;
   /** Proyecto aún en construcción: en lugar de enlaces muestra "En desarrollo". */
   inDevelopment?: boolean;
+  /** Sistema a la venta: muestra "En venta" con un enlace a la página de contacto. */
+  forSale?: boolean;
 }
 
 export interface Skill {
