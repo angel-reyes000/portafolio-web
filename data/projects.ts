@@ -18,6 +18,24 @@ const PYQT6_REPO = "https://github.com/angel-reyes000/Proyectos-Python-PyQt6.git
  */
 export const projects: Project[] = [
   {
+    slug: "cvision",
+    title: "CVision",
+    summary: "Análisis de CV con IA: resumen del candidato y porcentaje de similitud con la vacante.",
+    description:
+      "Sistema que analiza CV con inteligencia artificial y devuelve un resumen del candidato junto con su porcentaje de similitud con la vacante, para facilitar y agilizar la revisión de currículums. También permite crear vacantes y guardar contactos. El frontend está desarrollado con Next.js, TypeScript, Tailwind CSS y CSS; el backend, con Python, FastAPI y LangChain, y PostgreSQL como base de datos.",
+    category: "ia",
+    context: "Personal",
+    image: {
+      src: "/images/projects/cvision.webp",
+      alt: "Pantalla de análisis de CVision con la carga de CV en PDF, la selección de vacante y un candidato con 93 % de similitud",
+      width: 1600,
+      height: 814,
+    },
+    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "CSS", "Python", "FastAPI", "LangChain", "PostgreSQL"],
+    links: [],
+    forSale: true,
+  },
+  {
     slug: "5-y-gana",
     title: "5 y Gana",
     summary: "Juego caritativo de ruleta en tiempo real para una asociación benéfica, con donativos mediante Stripe.",
